@@ -5,9 +5,7 @@ Recreation of a small section of an Amiga Demo scene created by [Melon](https://
 
 I was fascinated by the visual effect and recreated it in Processing. Here is a short example of what the code creates:
 
-
-<video src="./documentation/output.mp4" width="640" height="360" controls></video>
-
+https://github.com/user-attachments/assets/7edfd34e-b791-42e2-9410-d691315af6d2
 
 ## Psuedocode-ish
 
